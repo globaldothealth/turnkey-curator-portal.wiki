@@ -33,7 +33,7 @@
 - Use Mongo compass or shell to connect to Mongo DB using mongodb+srv://`username`:`password`@covid19-map-cluster01.sc7u9.mongodb.net/ (Example for covid19 DB)
 - **NOTE**: Other DB's on this cluster will each need their own credential
 
-# Database and collections creation
+## Database and collections creation
 - Non curator portal related outbreaks like Marburg, Ebola process
   - Login to Mongo Cloud
   - Create database manually
@@ -322,13 +322,13 @@ Note:
 
   - [x] Go over entire process in case of new outbreak.
 
+  - [x] GitHub Wiki - Add this documentation to GitHub wiki page
+
   - [ ] DevOps
      - [ ] Why are Load Balancer target listeners EC2? instead of fargate nodes
      - [ ] Due to predefined EC2's as t3-large, Wil it limit auto scaling 
 
   - [ ] Go over https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Influenza)
-
-  - [ ] GitHub Wiki - Add this documentation to GitHub wiki page
 
   - [ ] turnkey-curator-portal/verification/curator-service/api/src/model
      - [ ] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
@@ -346,11 +346,11 @@ Note:
 
 - [ ] Go over screen details for each of the following.
 
-      ![alt text](image.png)
+    ![image](https://github.com/user-attachments/assets/d50952f3-f27d-4f57-957d-4d7bd7aa3deb)
 
  - [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
  
- - [ ] Create github tickets for ToDo items
+ - [ ] Create GitHub tickets for ToDo items
 
   # To Do's
   - [x] Give ourselves role of Admin, curator, junior curator etc.
