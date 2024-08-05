@@ -328,8 +328,6 @@ Note:
      - [ ] Why are Load Balancer target listeners EC2? instead of fargate nodes
      - [ ] Due to predefined EC2's as t3-large, Wil it limit auto scaling 
 
-  - [ ] Go over https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Influenza)
-
   - [ ] turnkey-curator-portal/verification/curator-service/api/src/model
      - [ ] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
 
@@ -351,6 +349,7 @@ Note:
  - [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
  
  - [ ] Create GitHub tickets for ToDo items
+  - [ ] Go over https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Influenza)
 
   # To Do's
   - [x] Give ourselves role of Admin, curator, junior curator etc.
