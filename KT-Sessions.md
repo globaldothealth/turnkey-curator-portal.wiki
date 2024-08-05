@@ -2,7 +2,7 @@
 # Knowledge Transfer meeting recordings
 - https://drive.google.com/drive/folders/1b3w9chjJgOF9UNjizpcEfUn2nv7isSjr
 
-# Repositories
+# Repositories (Some of them)
 - https://github.com/globaldothealth (Contains all repositories)
 - https://github.com/globaldothealth/turnkey-curator-portal (Curator UI server, Curator API server, Data Server)
 - https://github.com/globaldothealth/outbreak-viz-template (Used to display map UI and contains the template for any outbreak’s visualization map)
