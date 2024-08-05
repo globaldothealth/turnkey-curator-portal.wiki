@@ -33,6 +33,19 @@
 - Use Mongo compass or shell to connect to Mongo DB using mongodb+srv://`username`:`password`@covid19-map-cluster01.sc7u9.mongodb.net/ (Example for covid19 DB)
 - **NOTE**: Other DB's on this cluster will each need their own credential
 
+# Database and collections creation
+- Non curator portal related outbreaks like Marburg, Ebola process
+  - Login to Mongo Cloud
+  - Create database manually
+  - To create collections , Run DB.insert() and mongo will create collection
+  - No automated scripts as yet
+
+- Curator portal related outbreaks like Covid19
+  - Login to Mongo Cloud
+  - Create dtabase manually
+  - Collections are probably (?) created when BE server is reached for first request
+  - Scripts in this folder are used to run migrations- `data-serving/scripts/setup-db`
+
 # Local Setup
 ## Curator UI server, Curator API server, Data Server, Geocoding Service, Mongo Database
 - Follow the readme at https://github.com/globaldothealth/turnkey-curator-portal/blob/main/dev/README.md
@@ -89,6 +102,12 @@ Note:
 - https://drive.google.com/file/d/1e1cDnAUrxokRBUd2RwEX8El8IOG9Idj4/view?usp=sharing
 
 ![image](https://github.com/user-attachments/assets/c05df7c7-acb8-45fc-b6fc-3df3bb5dcd6f)
+
+
+
+
+![image](https://github.com/user-attachments/assets/1cfb1216-8ecc-4795-a920-732e19ac44c7)
+
 
 
 ## Main WordPress site
@@ -202,20 +221,6 @@ Note:
    - Admin
    - Curator
    - Junior Curator
-
-# Mongo DB
-- Non curator portal related outbreaks like Marburg, Ebola process
-  - Login to Mongo Cloud
-  - Create dtabase manually
-  - To create collections , Run DB.insert() and mongo will create collection
-  - No automated scripts as yet
-
-- Curator portal related outbreaks like Covid19
-  - Login to Mongo Cloud
-  - Create dtabase manually
-  - Collections are probably (?) created when BE server is reached for first request
-  - Scripts in this folder are used to run migrations- `data-serving/scripts/setup-db`
-
 
 # DevOps - Terraform / EKS Fargate
 - All the .env files needed for terraform and EKS Fargate are located at S3 bucket named `terraform-secrets`
