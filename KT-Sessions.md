@@ -101,13 +101,10 @@ Note:
 - Following is the link to update the deploy architecture diagram
 - https://drive.google.com/file/d/1e1cDnAUrxokRBUd2RwEX8El8IOG9Idj4/view?usp=sharing
 
-![image](https://github.com/user-attachments/assets/c05df7c7-acb8-45fc-b6fc-3df3bb5dcd6f)
+![image](https://github.com/user-attachments/assets/29c10b15-fc19-4a45-b0d2-c8ae013e4c08)
 
 
-
-
-![image](https://github.com/user-attachments/assets/1cfb1216-8ecc-4795-a920-732e19ac44c7)
-
+![image](https://github.com/user-attachments/assets/18fd489c-3d84-413a-b70a-84c1c2186c8e)
 
 
 ## Main WordPress site
