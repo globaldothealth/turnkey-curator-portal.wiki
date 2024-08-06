@@ -98,12 +98,13 @@ Note:
 - Geolocation System for Map Visualization - https://docs.google.com/document/d/1ZbGscCnhZIzaO1IULq2e2Tmc3zYSYswNWE-SoWbBQbg/edit?usp=sharing
 
 ## Deployment Architecture
-- Following is the link to update the deploy architecture diagram
+### Following is the link to update the deploy architecture diagram
 - https://drive.google.com/file/d/1e1cDnAUrxokRBUd2RwEX8El8IOG9Idj4/view?usp=sharing
 
+### Turnkey Curator Portal
 ![image](https://github.com/user-attachments/assets/29c10b15-fc19-4a45-b0d2-c8ae013e4c08)
 
-
+### Main WordPress site and Visualizations
 ![image](https://github.com/user-attachments/assets/18fd489c-3d84-413a-b70a-84c1c2186c8e)
 
 
