@@ -330,10 +330,10 @@ Note:
      - [ ] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
 
  - [ ] turnkey-curator-portal/suggest
-     - [ ] what is the purpose and how is the code here being used/run?
+     - [ ] what is the purpose, usage and deployment?
 
  - [ ] turnkey-curator-portal/api (Python/R)
-     - [ ] what is the purpose and how is the code here being used/run?
+     - [ ] what is the purpose, usage and deployment?
 
   - [ ] Explain more about following and its usage via API calls (verification/curator-service/api/src/index.ts)
       - [ ] AwsBatchClient
