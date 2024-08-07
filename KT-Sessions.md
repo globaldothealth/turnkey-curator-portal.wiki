@@ -102,10 +102,10 @@ Note:
 - https://drive.google.com/file/d/1e1cDnAUrxokRBUd2RwEX8El8IOG9Idj4/view?usp=sharing
 
 ### Turnkey Curator Portal
-![image](https://github.com/user-attachments/assets/29c10b15-fc19-4a45-b0d2-c8ae013e4c08)
+![image](https://github.com/user-attachments/assets/0dcadfc8-1bac-49d0-a64e-124345ab8769)
 
 ### Main WordPress site and Visualizations
-![image](https://github.com/user-attachments/assets/18fd489c-3d84-413a-b70a-84c1c2186c8e)
+![image](https://github.com/user-attachments/assets/672c57fd-2391-4e53-8491-fbdc3a5640b4)
 
 
 ## Main WordPress site
@@ -323,8 +323,12 @@ Note:
   - [x] GitHub Wiki - Add this documentation to GitHub wiki page
 
   - [ ] DevOps
-     - [ ] Why are Load Balancer target listeners EC2? instead of fargate nodes
+     - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
      - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
+
+  - [ ] PR review 
+      - [ ] https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Scheduler job)
+      - [ ] https://github.com/globaldothealth/terraform/pull/40 (DevOps)
 
   - [ ] turnkey-curator-portal/verification/curator-service/api/src/model
      - [ ] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
@@ -347,7 +351,7 @@ Note:
  - [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
  
  - [ ] Create GitHub tickets for ToDo items
-  - [ ] Go over https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Influenza)
+
 
   # To Do's
   - [x] Give ourselves role of Admin, curator, junior curator etc.
