@@ -182,6 +182,7 @@ Note:
 - Used as BE for Curator UI
 - Any API's with `/geocode` are **proxied** into above "geocoding" python app running at 8080; Docker file has  LOCATION_SERVICE_URL: "http://geocoding:8080"
 - Any CRUD's are forwarded to "data-serving" layer via DATASERVER_URL: "http://data:3000"
+- turnkey-curator-portal/verification/curator-service/api/src/model - Some of these were used for automated ingestion during Covid. Ticket is created to research what of these are used.
 
 - To run any API
   - (1) If you don't have user on the system yet
@@ -322,16 +323,19 @@ Note:
 
   - [x] GitHub Wiki - Add this documentation to GitHub wiki page
 
+  - [x] PR review 
+      - [x] https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Scheduler job)
+      - [x] https://github.com/globaldothealth/terraform/pull/40 (DevOps)
+
+  - [x] turnkey-curator-portal/verification/curator-service/api/src/model
+     - [x] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
   - [ ] DevOps
      - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
      - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
 
-  - [ ] PR review 
-      - [ ] https://github.com/globaldothealth/avian-influenza-2024/pull/2 (Scheduler job)
-      - [ ] https://github.com/globaldothealth/terraform/pull/40 (DevOps)
 
-  - [ ] turnkey-curator-portal/verification/curator-service/api/src/model
-     - [ ] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
+
+
 
  - [ ] turnkey-curator-portal/suggest
      - [ ] what is the purpose, usage and deployment?
@@ -376,5 +380,6 @@ Note:
       - [ ] Unused EKS Pods
       - [ ] Unused ECR
       - [ ] Basically tear-down infra that are post 100 days and unused
+  - [ ] Create ticket to research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
   - [ ] Split AWS infrastructure in its own sub accounts for DEV, QA, PROD environment
   - [ ] Move `ghcr.io` containers to `ECS`? (So all container images will be in one place)
