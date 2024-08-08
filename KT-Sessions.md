@@ -183,6 +183,7 @@ Note:
 - Any API's with `/geocode` are **proxied** into above "geocoding" python app running at 8080; Docker file has  LOCATION_SERVICE_URL: "http://geocoding:8080"
 - Any CRUD's are forwarded to "data-serving" layer via DATASERVER_URL: "http://data:3000"
 - turnkey-curator-portal/verification/curator-service/api/src/model - Some of these were used for automated ingestion during Covid. Ticket is created to research what of these are used.
+- AwsBatchClient - Links source created to automated ingestion process (More info 26:00 to 30:00 https://drive.google.com/file/d/1H77Eya-MWvdEzP-KgcIZmEUFL5r00hBj/view?usp=sharing)
 
 - To run any API
   - (1) If you don't have user on the system yet
@@ -213,8 +214,18 @@ Note:
 - `Pivot tables` menu on Curator UI is make sure uploaded google spreadsheet data matches to what's being imported in MongoDB
 
 ### turnkey-curator-portal/suggest
+- Contains list of symptoms and occupations that are used to pre-fill UI
+- For example - 
+  turnkey-curator-portal/verification/curator-service/ui/src/components/new-case-form-fields/Demographics.tsx uses                     `optionsLocation="https://raw.githubusercontent.com/globaldothealth/list/main/suggest/occupations.txt"`
+
+  turnkey-curator-portal/verification/curator-service/ui/src/components/new-case-form-fields/Symptoms.tsx uses `optionsLocation="https://raw.githubusercontent.com/globaldothealth/list/main/suggest/symptoms.txt"` 
+
+- Currently these suggestions are used from list repo, but ticket created to use them from turnkey-curator-portal/suggest
 
 ### turnkey-curator-portal/api(Python/R) 
+- Thin wrapper that allows clients to download curator portal data by country using API KEY
+- There's no deployment for this. Code is copied on to clients machine, dependencies are installed followed by actually running the code
+- This readme has more detailed information - `turnkey-curator-portal/api/README.md`
 
 ### Types of Users (for curator admin portal)
    - Admin
@@ -329,31 +340,28 @@ Note:
 
   - [x] turnkey-curator-portal/verification/curator-service/api/src/model
      - [x] Are Mongoose data models not used anymore (as we have data-serving)? If so, can we delete those from codebase?
-  - [ ] DevOps
-     - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
-     - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
 
+ - [x] turnkey-curator-portal/suggest
+     - [x] what is the purpose, usage and deployment?
 
+ - [x] turnkey-curator-portal/api (Python/R)
+     - [x] what is the purpose, usage and deployment?
 
+  - [x] Explain more about following and its usage via API calls (`verification/curator-service/api/src/index.ts`)
+      - [x] AwsBatchClient
+      - [x] AwsLambdaClient
+      - [x] EmailClient 
 
-
- - [ ] turnkey-curator-portal/suggest
-     - [ ] what is the purpose, usage and deployment?
-
- - [ ] turnkey-curator-portal/api (Python/R)
-     - [ ] what is the purpose, usage and deployment?
-
-  - [ ] Explain more about following and its usage via API calls (verification/curator-service/api/src/index.ts)
-      - [ ] AwsBatchClient
-      - [ ] AwsLambdaClient
-      - [ ] EmailClient 
-
-- [ ] Go over screen details for each of the following.
+- [x] Go over screen details for each of the following.
 
     ![image](https://github.com/user-attachments/assets/d50952f3-f27d-4f57-957d-4d7bd7aa3deb)
 
  - [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
  
+  - [ ] DevOps
+     - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
+     - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
+
  - [ ] Create GitHub tickets for ToDo items
 
 
@@ -381,5 +389,6 @@ Note:
       - [ ] Unused ECR
       - [ ] Basically tear-down infra that are post 100 days and unused
   - [ ] Create ticket to research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
+  - [ ] Currently suggestions are used from list repo, but create ticket to use them from turnkey-curator-portal/suggest
   - [ ] Split AWS infrastructure in its own sub accounts for DEV, QA, PROD environment
   - [ ] Move `ghcr.io` containers to `ECS`? (So all container images will be in one place)
