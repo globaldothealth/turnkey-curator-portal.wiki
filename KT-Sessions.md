@@ -380,14 +380,14 @@ Note:
       - [x] Delete unused GitHub actions from https://github.com/globaldothealth/turnkey-curator-portal/tree/main/.github/workflows
       - [x] Remove `data-serving/scripts/convert-covid19-data` folder, if not used by turnkey portal
   - [x] GitHub ticket following https://github.com/globaldothealth/turnkey-curator-portal/issues/146
-        - [x] Clear clutter from AWS infrastructure by deleting
-            - [x] Unused Route 53
-            - [x] Unused S3 buckets
-            - [x] Unused Batch jobs
-            - [x] Unused Event Bridge rules
-            - [x] Unused EKS Pods
-            - [x] Unused ECR
-            - [x] Basically tear-down infra that are post 100 days and unused
+      - [x] Clear clutter from AWS infrastructure by deleting
+         - [x] Unused Route 53
+          - [x] Unused S3 buckets
+          - [x] Unused Batch jobs
+          - [x] Unused Event Bridge rules
+          - [x] Unused EKS Pods
+          - [x] Unused ECR
+          - [x] Basically tear-down infra that are post 100 days and unused
   - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/147
       - [x] Research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
   - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/148
