@@ -375,20 +375,24 @@ Note:
   - [x] WordPress website cannot be setup locally, its all online.
   - [x] Go over API that creates cases and dig some more in various aspects of codebase.
   - [x] Create Deploy/Architecture diagrams
-  - [ ] Add MFA to AWS account login
-  - [ ] Store relevant information to 1Password
-  - [ ] `reusable-data-service` is **NOT** used. Delete folder https://github.com/globaldothealth/turnkey-curator-portal/tree/main/data-serving/reusable-data-service
-  - [ ] Delete unused GitHub actions from https://github.com/globaldothealth/turnkey-curator-portal/tree/main/.github/workflows
-  - [ ] Remove `data-serving/scripts/convert-covid19-data` folder, if not used by turnkey portal
-  - [ ] Clear clutter from AWS infrastructure by deleting
-      - [ ] Unused Route 53
-      - [ ] Unused S3 buckets
-      - [ ] Unused Batch jobs
-      - [ ] Unused Event Bridge rules
-      - [ ] Unused EKS Pods
-      - [ ] Unused ECR
-      - [ ] Basically tear-down infra that are post 100 days and unused
-  - [ ] Create ticket to research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
-  - [ ] Currently suggestions are used from list repo, but create ticket to use them from turnkey-curator-portal/suggest
+  - [x] GitHub ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/145
+      - [x] `reusable-data-service` is **NOT** used. Delete folder https://github.com/globaldothealth/turnkey-curator-portal/tree/main/data-serving/reusable-data-service
+      - [x] Delete unused GitHub actions from https://github.com/globaldothealth/turnkey-curator-portal/tree/main/.github/workflows
+      - [x] Remove `data-serving/scripts/convert-covid19-data` folder, if not used by turnkey portal
+  - [x] GitHub ticket following https://github.com/globaldothealth/turnkey-curator-portal/issues/146
+        - [x] Clear clutter from AWS infrastructure by deleting
+            - [x] Unused Route 53
+            - [x] Unused S3 buckets
+            - [x] Unused Batch jobs
+            - [x] Unused Event Bridge rules
+            - [x] Unused EKS Pods
+            - [x] Unused ECR
+            - [x] Basically tear-down infra that are post 100 days and unused
+  - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/147
+      - [x] Research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
+  - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/148
+      - [x] Currently suggestions are used from list repo, but create ticket to use them from turnkey-curator-portal/suggest
   - [ ] Split AWS infrastructure in its own sub accounts for DEV, QA, PROD environment
   - [ ] Move `ghcr.io` containers to `ECS`? (So all container images will be in one place)
+  - [ ] Add MFA to AWS account login
+  - [ ] Store relevant information to 1Password
