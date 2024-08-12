@@ -356,13 +356,13 @@ Note:
 
     ![image](https://github.com/user-attachments/assets/d50952f3-f27d-4f57-957d-4d7bd7aa3deb)
 
- - [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
- 
-  - [ ] DevOps
-     - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
-     - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
+- [x] Create GitHub tickets for ToDo items
 
- - [ ] Create GitHub tickets for ToDo items
+- [ ] Go over other 2 remaining projects in `scripts` dir - usage, deployment etc.
+ 
+ - [ ] DevOps
+    - [ ] Why are Load Balancer target listeners EC2? instead of Fargate nodes
+    - [ ] Due to predefined EC2's as t3-large, Will it limit auto scaling 
 
 
   # To Do's
@@ -392,7 +392,9 @@ Note:
       - [x] Research which of these models are used (for automated ingestion) and/or delete entire model folder - turnkey-curator-portal/verification/curator-service/api/src/model
   - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/148
       - [x] Currently suggestions are used from list repo, but create ticket to use them from turnkey-curator-portal/suggest
-  - [ ] Split AWS infrastructure in its own sub accounts for DEV, QA, PROD environment
-  - [ ] Move `ghcr.io` containers to `ECS`? (So all container images will be in one place)
-  - [ ] Add MFA to AWS account login
+  - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/149
+      - [x] Split AWS infrastructure in its own sub accounts for DEV, QA, PROD environment
+      - [x] Add MFA to AWS account login
+  - [x] Github ticket https://github.com/globaldothealth/turnkey-curator-portal/issues/150
+      - [x] Move `ghcr.io` containers to `ECS`? (So all container images will be in one place)
   - [ ] Store relevant information to 1Password
